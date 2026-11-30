@@ -1,0 +1,16 @@
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.exe
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.deps.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.runtimeconfig.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.runtimeconfig.dev.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\bin\Debug\net10.0\bai03.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\refint\bai03.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\ref\bai03.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai03\obj\Debug\net10.0\bai03.csproj.Up2Date
