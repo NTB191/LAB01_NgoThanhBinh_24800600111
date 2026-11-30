@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "bai02_quanlysinhvien/1.0.0": {
+        "runtime": {
+          "bai02_quanlysinhvien.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "bai02_quanlysinhvien/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

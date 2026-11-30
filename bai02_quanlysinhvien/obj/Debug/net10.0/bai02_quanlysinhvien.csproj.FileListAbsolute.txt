@@ -1,0 +1,16 @@
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.exe
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.deps.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.runtimeconfig.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.runtimeconfig.dev.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\bin\Debug\net10.0\bai02_quanlysinhvien.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\refint\bai02_quanlysinhvien.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_quanlysinhvien.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\ref\bai02_quanlysinhvien.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai02_quanlysinhvien\obj\Debug\net10.0\bai02_qu.DE25BA34.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.exe
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.deps.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.runtimeconfig.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.runtimeconfig.dev.json
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\bin\Debug\net10.0\bai01_doanso.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\refint\bai01_doanso.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.pdb
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_doanso.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\ref\bai01_doanso.dll
+C:\Users\Administrator\source\repos\LAB01_NgoThanhBinh_24800600111\bai01_doanso\obj\Debug\net10.0\bai01_do.73667FD6.Up2Date
